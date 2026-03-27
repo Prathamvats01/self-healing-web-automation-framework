@@ -1,0 +1,37 @@
+# Maven build
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Allure
+.allure/
+allure-results/
+allure-report/
+
+# Logs
+*.log
+logs/
+
+# Reports & test artifacts
+reports/
+screenshots/
+test-output/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python leftovers (if any mixed tooling)
+__pycache__/
+*.pyc
+
+# Node (if Appium or JS tools used)
+node_modules/
+package-lock.json
